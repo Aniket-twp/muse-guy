@@ -1,0 +1,12 @@
+{
+  "name": "repo-ready",
+  "version": "0.1.0",
+  "description": "Check whether an open-source repository is ready for contributors: license, README, contributing guide, security policy, and secret-leak guards.",
+  "type": "module",
+  "bin": { "repo-ready": "src/cli.js" },
+  "exports": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "keywords": ["open-source", "maintainer", "repository", "checklist", "cli"]
+}
